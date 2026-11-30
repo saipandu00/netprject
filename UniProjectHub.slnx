@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UniProjectHub.API/UniProjectHub.API.csproj" />
+    <Project Path="src/UniProjectHub.Application/UniProjectHub.Application.csproj" />
+    <Project Path="src/UniProjectHub.Domain/UniProjectHub.Domain.csproj" />
+    <Project Path="src/UniProjectHub.Infrastructure/UniProjectHub.Infrastructure.csproj" />
+  </Folder>
+</Solution>
